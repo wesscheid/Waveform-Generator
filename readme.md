@@ -21,12 +21,25 @@ If you don't have FFmpeg, grab it from [ffmpeg.org](https://ffmpeg.org/download.
 
 ## How to Use
 
+The script supports three modes:
+
+### Batch Process (Folder Mode)
 1. Copy `waveform.bat` into the folder with your media files
 2. Double-click the batch file
-3. Wait while it processes each file
-4. Find your waveform PNGs next to the original files
+3. It processes every compatible file in that folder
 
-Each output file gets the same name as the input with a `.png` extension.
+### Drag and Drop
+1. Select one or more media files
+2. Drag them onto `waveform.bat`
+3. They'll be processed wherever they are
+
+### Command Line (Single or Multiple Files)
+```batch
+waveform.bat audio.mp3
+waveform.bat song1.mp3 song2.wav video.mp4
+```
+
+Each output file gets the same name as the input with a `.png` extension, saved in the same location as the source file.
 
 ## Output Specs
 
